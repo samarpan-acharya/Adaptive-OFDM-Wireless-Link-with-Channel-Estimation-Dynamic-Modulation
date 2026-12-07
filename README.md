@@ -76,7 +76,6 @@ Frequency-Domain Equalization (ZF vs. Regularized MMSE)
           ▼
 Hard-Decision Slicing, Gray Demapping & AMC Throughput Evaluation
 ```
-```markdown
 ---
 
 ## Simulation Results
@@ -102,7 +101,7 @@ Side-by-side comparison of raw multipath-distorted subcarriers against pilot-est
 ![16-QAM Receiver Constellations](4_rx_constellations.png)
 ```
 ---
-
+```
 ## Performance Evaluation Summary
 
 | Metric / Operating Regime | QPSK Mode | 16-QAM Mode |
@@ -147,3 +146,15 @@ Adaptive-OFDM-Wireless-Link-with-Channel-Estimation-Dynamic-Modulation/
 ├── 3_spectral_efficiency_vs_snr.png # Net spectral efficiency vs. SNR (1.20 vs. 2.40 bps/Hz)
 ├── 4_rx_constellations.png     # 16-QAM raw vs. ZF vs. MMSE equalized constellations (20 dB)
 └── README.md
+```
+## Author
+
+**Samarpan Acharya**
+
+B.Tech, Electronics and Communication Engineering
+
+National Institute of Technology Rourkela
+
+## License
+
+This project is licensed under the **MIT License**.
