@@ -1,4 +1,4 @@
-Z# Adaptive OFDM Wireless Link with Channel Estimation & Dynamic Modulation
+# Adaptive OFDM Wireless Link with Channel Estimation & Dynamic Modulation
 
 This project implements a modular physical-layer (PHY) baseband simulation of an Orthogonal Frequency-Division Multiplexing (OFDM) wireless transceiver in base MATLAB without external toolboxes. The design models an IEEE 802.11a / LTE-inspired $20\text{ MHz}$ baseband link operating across frequency-selective Rayleigh multipath channels, integrating Gray-coded QPSK/16-QAM modulation, 64-point IFFT/FFT framing, cyclic prefix (CP) guard intervals, pilot-aided least-squares channel estimation, Zero-Forcing (ZF) vs. MMSE frequency-domain equalization, and SNR-aware adaptive modulation.
 
