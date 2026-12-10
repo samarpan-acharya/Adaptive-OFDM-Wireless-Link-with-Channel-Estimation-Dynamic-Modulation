@@ -102,7 +102,7 @@ Side-by-side comparison of raw multipath-distorted subcarriers against pilot-est
 ### Simulink System-Level Model
 ![Simulink OFDM Transceiver](Screenshot%202026-12-07%20194522.png)
 ```
----
+
 ```
 ## Performance Evaluation Summary
 
